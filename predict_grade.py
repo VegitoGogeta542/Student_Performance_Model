@@ -16,6 +16,5 @@ X_new = pd.DataFrame([{
 }])
 X_new_scaled = scaler.transform(X_new)
 
-# Predict
 prediction = model.predict(X_new_scaled)
 print("🎓 Predicted Grade:", prediction[0])
